@@ -1,0 +1,44 @@
+[
+    {
+      "nome": "Thiago Alencar Souza",
+      "cpf": "219.843.765-12",
+      "cep": "80020-100",
+      "nascimento": "1997-03-14",
+      "rua": "Rua XV de Novembro",
+      "numero": "510",
+      "bairro": "Centro",
+      "cidade": "Curitiba",
+      "uf": "PR",
+      "email": "thiago.alencar@exemplo.com",
+      "celular": "(41) 99876-1122",
+      "senha": "Thiago#2026"
+    },
+    {
+      "nome": "Mariana Rocha Lima",
+      "cpf": "504.312.897-65",
+      "cep": "80530-000",
+      "nascimento": "2001-07-19",
+      "rua": "Rua Mateus Leme",
+      "numero": "2104",
+      "bairro": "Centro Cívico",
+      "cidade": "Curitiba",
+      "uf": "PR",
+      "email": "mariana.r.lima@exemplo.com",
+      "celular": "(41) 99234-5566",
+      "senha": "Mariana*2025"
+    },
+    {
+      "nome": "Carlos Eduardo Farias",
+      "cpf": "143.658.921-04",
+      "cep": "81050-120",
+      "nascimento": "1994-12-05",
+      "rua": "Avenida República Argentina",
+      "numero": "3411",
+      "bairro": "Portão",
+      "cidade": "Curitiba",
+      "uf": "PR",
+      "email": "carlos.eduardo@exemplo.com",
+      "celular": "(41) 98543-8899",
+      "senha": "CarlosE_94!"
+    }
+  ]
